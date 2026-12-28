@@ -1,0 +1,4 @@
+interface:
+  display_name: "最小充分实现"
+  short_description: "编码前查找语义一致的复用点，减少多余结构和重复规则并保留必要边界"
+  default_prompt: "使用 $minimal-implementation 完成本次改动，优先复用现有能力，检查新增复杂度并保留必要防护。"

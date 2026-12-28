@@ -1,0 +1,4 @@
+interface:
+  display_name: "核实审查反馈"
+  short_description: "跨项目核实审查意见，按事实处理缺陷、澄清疑点并继续独立明确的工作"
+  default_prompt: "使用 $review-feedback 核实这些审查意见，在已授权范围内修复，并说明不适用及待确认项。"

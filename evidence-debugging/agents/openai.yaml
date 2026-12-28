@@ -1,0 +1,4 @@
+interface:
+  display_name: "基于证据排障"
+  short_description: "跨项目定位故障根因，以最小复现和假设验证推进修复并保留验证边界"
+  default_prompt: "使用 $evidence-debugging 排查当前故障，验证原因并在授权范围内完成最小修复。"
